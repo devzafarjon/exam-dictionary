@@ -17,12 +17,10 @@ export const DictionaryEntry = ({ data, onPlayAudio }) => {
     }
   };
 
-  // Get first available audio URL
   const audioUrl = data.phonetics?.find(p => p.audio)?.audio;
 
   const handlePlayAudio = () => {
     if (audioUrl && onPlayAudio) {
-      // Fix audio URL if it starts with // (relative protocol)
       const fixedUrl = audioUrl.startsWith('//') ? `https:${audioUrl}` : audioUrl;
       onPlayAudio(fixedUrl);
     }
@@ -32,7 +30,6 @@ export const DictionaryEntry = ({ data, onPlayAudio }) => {
 
   return (
     <div className={`dictionary-entry ${getFontClass()}`}>
-      {/* Word and Phonetic */}
       <div className="word-header">
         <div className="word-title-container">
           <div className="word-row">
@@ -45,7 +42,6 @@ export const DictionaryEntry = ({ data, onPlayAudio }) => {
         </div>
       </div>
 
-      {/* Meanings */}
       {data.meanings.map((meaning, index) => (
         <div key={index} className="meaning-section">
           <div className="meaning-header">
@@ -86,7 +82,6 @@ export const DictionaryEntry = ({ data, onPlayAudio }) => {
         </div>
       ))}
 
-      {/* Source */}
       {data.sourceUrls && data.sourceUrls.length > 0 && (
         <div className="source-section">
           <h3 className="source-label">Source</h3>

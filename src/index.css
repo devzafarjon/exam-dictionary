@@ -28,7 +28,6 @@
   --border-color: var(--color-very-light-gray);
 }
 
-/* Reset & Base Styles */
 * {
   margin: 0;
   padding: 0;
@@ -60,7 +59,6 @@ body {
   min-height: 100vh;
 }
 
-/* Typography */
 .font-sans {
   font-family: 'Inter', sans-serif;
 }
@@ -73,7 +71,6 @@ body {
   font-family: 'Inconsolata', monospace;
 }
 
-/* Layout */
 .app-container {
   min-height: 100vh;
   width: 100%;
@@ -117,7 +114,6 @@ body {
   }
 }
 
-/* Header */
 .header {
   display: flex;
   align-items: center;
@@ -276,7 +272,6 @@ body {
   display: block;
 }
 
-/* Search Field */
 .search-container {
   margin-bottom: 1.5rem;
 }
@@ -365,7 +360,6 @@ body {
   font-size: 0.875rem;
 }
 
-/* Play Button */
 .play-button {
   width: 3rem;
   height: 3rem;
@@ -405,7 +399,6 @@ body {
   }
 }
 
-/* Dictionary Entry */
 .dictionary-entry {
   display: flex;
   flex-direction: column;
@@ -473,7 +466,6 @@ body {
   }
 }
 
-/* Meaning Section */
 .meaning-section {
   display: flex;
   flex-direction: column;
@@ -621,7 +613,6 @@ body {
   text-decoration: underline;
 }
 
-/* Source */
 .source-section {
   padding-top: 1.5rem;
   border-top: 1px solid var(--border-color);
@@ -666,7 +657,6 @@ body {
   display: block;
 }
 
-/* NotFound */
 .not-found {
   display: flex;
   flex-direction: column;
@@ -744,7 +734,6 @@ body {
   }
 }
 
-/* Loading & Idle States */
 .loading-state,
 .idle-state {
   text-align: center;
